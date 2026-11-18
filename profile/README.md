@@ -72,7 +72,7 @@ not a default target for these repositories.
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-migration">xian-migration</a></td>
-      <td>Optional offline tooling to convert exported legacy chain state into genesis for the current VM and verify the result</td>
+      <td>Optional offline migration rehearsal targeting the pinned archived V1 runtime; current V2 migration requires a separate accepted plan</td>
     </tr>
   </tbody>
   <tbody>
@@ -121,7 +121,7 @@ not a default target for these repositories.
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-contracting-hub-web">xian-contracting-hub-web</a></td>
-      <td>Curated contract catalog for browsing, inspecting, rating, and deploying contracts</td>
+      <td>Curated contract catalog for browsing, inspecting, rating, and opening source in the browser Playground</td>
     </tr>
   </tbody>
   <tbody>
