@@ -108,6 +108,10 @@ not a default target for these repositories.
       <td><a href="https://github.com/xian-technology/xian-wallet-mobile">xian-wallet-mobile</a></td>
       <td>Mobile wallet app for the Xian ecosystem</td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/xian-technology/xian-wallet-cli">xian-wallet-cli</a></td>
+      <td>Terminal wallet with encrypted accounts, transaction review, and scoped agent signing grants</td>
+    </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">Contract Standards and Examples</th></tr>
