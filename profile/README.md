@@ -4,7 +4,7 @@
 
 Write smart contracts in Python, run application-specific networks, and connect
 shared state to your software through Python and JavaScript / TypeScript SDKs.
-Xian brings together CometBFT consensus, a deterministic contract compiler and
+Xian brings together Malachite consensus, a deterministic contract compiler and
 VM, and tools for building, testing, and operating the full stack.
 
 The project prioritizes ease of use, flexible network composition, and
@@ -41,7 +41,7 @@ not a default target for these repositories.
     <tr><th colspan="2" align="left">Core Protocol</th></tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-abci">xian-abci</a></td>
-      <td>CometBFT-facing node runtime, deterministic chain execution, state snapshots, and indexing services</td>
+      <td>Native Malachite node, deterministic chain execution, state snapshots, and indexing services</td>
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-contracting">xian-contracting</a></td>
