@@ -121,11 +121,11 @@ not a default target for these repositories.
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-contracts">xian-contracts</a></td>
-      <td>Python contract examples and reference contracts</td>
+      <td>Reusable Python contracts, standards and examples</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-contracting-hub-web">xian-contracting-hub-web</a></td>
-      <td>Curated contract catalog for browsing, inspecting, rating, and opening source in the browser Playground</td>
+      <td><a href="https://github.com/xian-technology/xian-hub-web">xian-hub-web</a></td>
+      <td>Xian Hub for discovering products and reusable contracts, inspecting source and downloading versioned packages</td>
     </tr>
   </tbody>
   <tbody>
