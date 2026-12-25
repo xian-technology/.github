@@ -22,7 +22,7 @@ operational clarity.
 | Build an application | The [Python SDK](https://github.com/xian-technology/xian-py) or [JavaScript / TypeScript SDK](https://github.com/xian-technology/xian-js) |
 | Run a local node or network | [xian-cli](https://github.com/xian-technology/xian-cli), backed by [xian-stack](https://github.com/xian-technology/xian-stack) and [xian-configs](https://github.com/xian-technology/xian-configs) |
 | Work with AI assistants | [Agent skills](https://github.com/xian-technology/xian-ai-skills), [context guides](https://github.com/xian-technology/xian-ai-guides), and the [MCP server](https://github.com/xian-technology/xian-mcp-server) |
-| Contribute across repositories | The [workspace guide](https://github.com/xian-technology/xian-meta/blob/main/docs/WORKSPACE.md) and each repository's README |
+| Contribute across repositories | The [workspace guide](https://github.com/xian-technology/xian-meta/blob/main/docs/WORKSPACE.md), the [interactive map](https://xian-technology.github.io/xian-map/), and each repository's README |
 
 ## Network Status
 
@@ -140,7 +140,7 @@ not a default target for these repositories.
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-ai-skills">xian-ai-skills</a></td>
-      <td>Reusable agent skills for SDK, node, and contract development workflows</td>
+      <td>Skills that teach coding agents to work with contracts, SDKs, nodes, wallets, and the DEX</td>
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-intentkit">xian-intentkit</a></td>
@@ -149,6 +149,10 @@ not a default target for these repositories.
     <tr>
       <td><a href="https://github.com/xian-technology/xian-tg-bot">xian-tg-bot</a></td>
       <td>Plugin-first Telegram bot framework for Xian</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/xian-technology/xian-tg-sticker">xian-tg-sticker</a></td>
+      <td>Animated Telegram stickers starring Ronin, the Xian snake</td>
     </tr>
   </tbody>
   <tbody>
@@ -163,7 +167,11 @@ not a default target for these repositories.
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-nft">xian-nft</a></td>
-      <td>XSC-0005 contracts, bootstrap tooling, and the PixelSnek NFT marketplace</td>
+      <td>XSC-0005 contracts, bootstrap tooling, a Python mint client, and the PixelSnek NFT marketplace</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/xian-technology/xian-dao">xian-dao</a></td>
+      <td>Contracts for shared treasuries governed by votes, and the website for them</td>
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-stable-protocol">xian-stable-protocol</a></td>
@@ -183,6 +191,10 @@ not a default target for these repositories.
     <tr>
       <td><a href="https://github.com/xian-technology/xian-technology-web">xian-technology-web</a></td>
       <td>Source for the Xian Technology website</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/xian-technology/xian-map">xian-map</a></td>
+      <td>Interactive map of the codebase: what each repository does and how the parts connect</td>
     </tr>
     <tr>
       <td><a href="https://github.com/xian-technology/xian-meta">xian-meta</a></td>
