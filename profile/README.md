@@ -2,37 +2,42 @@
 
 **Python-first infrastructure for programmable networks and decentralized applications.**
 
-Write smart contracts in Python, run application-specific networks, and connect
-shared state to your software through Python and JavaScript / TypeScript SDKs.
-Xian brings together Malachite consensus, a deterministic contract compiler and
-VM, and tools for building, testing, and operating the full stack.
+Write smart contracts in Python, run your own network, and connect it to your
+software through Python and JavaScript / TypeScript SDKs. Xian brings together
+Malachite consensus, a deterministic contract compiler and VM, and the tools to
+build, test and operate the full stack.
 
 The project prioritizes ease of use, flexible network composition, and
 operational clarity.
 
 *Xian [ shee - ahn ]: an immortal or transcendent being in Taoist tradition.*
 
-[Website](https://xian.technology) · [Documentation](https://docs.xian.technology) · [Contract playground](https://playground.xian.technology)
+[Website](https://xian.technology) · [Documentation](https://docs.xian.technology) · [Interactive code map](https://xian-technology.github.io/xian-map/)
 
 ## Start Here
 
 | I want to… | Start with |
 | --- | --- |
-| Learn and try smart contracts | [Documentation](https://docs.xian.technology), the [sandbox playground](https://playground.xian.technology), and [example contracts](https://github.com/xian-technology/xian-contracts) |
+| Learn and try smart contracts | The [contract docs](https://docs.xian.technology/smart-contracts/), the [playground](https://github.com/xian-technology/xian-playground-web), and [ready-made contracts](https://github.com/xian-technology/xian-contracts) |
 | Build an application | The [Python SDK](https://github.com/xian-technology/xian-py) or [JavaScript / TypeScript SDK](https://github.com/xian-technology/xian-js) |
-| Run a local node or network | [xian-cli](https://github.com/xian-technology/xian-cli), backed by [xian-stack](https://github.com/xian-technology/xian-stack) and [xian-configs](https://github.com/xian-technology/xian-configs) |
+| Use a wallet | The wallet for [Chrome](https://github.com/xian-technology/xian-wallet-browser), [phones](https://github.com/xian-technology/xian-wallet-mobile), or the [terminal](https://github.com/xian-technology/xian-wallet-cli) |
+| Run a local network | [xian-cli](https://github.com/xian-technology/xian-cli#local-networks), backed by [xian-stack](https://github.com/xian-technology/xian-stack) |
+| Operate nodes on servers | The [node docs](https://docs.xian.technology/node/) and [xian-deploy](https://github.com/xian-technology/xian-deploy) |
 | Work with AI assistants | [Agent skills](https://github.com/xian-technology/xian-ai-skills), [context guides](https://github.com/xian-technology/xian-ai-guides), and the [MCP server](https://github.com/xian-technology/xian-mcp-server) |
-| Contribute across repositories | The [workspace guide](https://github.com/xian-technology/xian-meta/blob/main/docs/WORKSPACE.md), the [interactive map](https://xian-technology.github.io/xian-map/), and each repository's README |
+| Contribute across repositories | The [workspace guide](https://github.com/xian-technology/xian-meta/blob/main/docs/WORKSPACE.md) and the [interactive map](https://xian-technology.github.io/xian-map/) |
 
 ## Network Status
 
 The current codebase has no active public mainnet or public testnet. Start with
-local nodes or localnet. Public-network deployment requires an accepted launch
-manifest; see the [mainnet launch plan](https://github.com/xian-technology/xian-meta/blob/main/docs/MAINNET_LAUNCH_PLAN.md)
+a local network. A public network requires an accepted launch manifest; see the
+[mainnet launch plan](https://github.com/xian-technology/xian-meta/blob/main/docs/MAINNET_LAUNCH_PLAN.md)
 and [compiler/runtime readiness](https://github.com/xian-technology/xian-meta/blob/main/docs/COMPILER_RUNTIME_LAUNCH_STATUS.md).
 
-Historical public-network material belongs to the `xian.org` ecosystem and is
-not a default target for these repositories.
+The DEX, DAO and stable protocol contracts are not finished products yet. Their
+READMEs say what is still missing before production use.
+
+Earlier public networks belong to the `xian.org` ecosystem and are not a default
+target for these repositories.
 
 ## Repositories
 
@@ -40,165 +45,165 @@ not a default target for these repositories.
   <tbody>
     <tr><th colspan="2" align="left">Core Protocol</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-abci">xian-abci</a></td>
-      <td>Native Malachite node, deterministic chain execution, state snapshots, and indexing services</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-abci">xian-abci</a></td>
+      <td>Node software: the application that executes blocks, the Rust consensus node built on Malachite, and the indexing, metrics and snapshot services around them</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-contracting">xian-contracting</a></td>
-      <td>Contract compiler, VM crates, source and artifact utilities, local test harness, and runtime packages</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-contracting">xian-contracting</a></td>
+      <td>Contract compiler, native Rust VM, and a local test harness that runs contracts the way validators do</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">Node Operations</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-cli">xian-cli</a></td>
-      <td>Operator CLI for network setup, node lifecycle, health checks, and automation</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-cli">xian-cli</a></td>
+      <td>Command line for operators: start local networks, prepare nodes, check their health, and send queries and transactions</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-configs">xian-configs</a></td>
-      <td>Canonical network manifests, genesis assets, templates, and system contracts</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-configs">xian-configs</a></td>
+      <td>Network definitions: one manifest per network, and the contracts and allocations that make up its genesis</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-stack">xian-stack</a></td>
-      <td>Docker images, Compose topology, localnet, monitoring, and the runtime backend used by the CLI</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-stack">xian-stack</a></td>
+      <td>Builds the signed node image and runs local validator networks, with the test suites that qualify a release</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-deploy">xian-deploy</a></td>
-      <td>Ansible deployment of released node images and prepared node homes to Linux hosts</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-deploy">xian-deploy</a></td>
+      <td>Ansible playbooks that verify signed node images and run, upgrade and check them on Linux hosts</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-governance-web">xian-governance-web</a></td>
-      <td>Validator governance console for proposals, voting, and chain status</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-governance-web">xian-governance-web</a></td>
+      <td>Web console where validators review proposals, create new ones and vote with their wallet; anyone can read along</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-migration">xian-migration</a></td>
-      <td>Optional offline migration rehearsal targeting the pinned archived V1 runtime; current V2 migration requires a separate accepted plan</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-migration">xian-migration</a></td>
+      <td>Offline rehearsal tool for moving a legacy chain to the archived V1 setup; new networks do not need it</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">SDKs and Developer Tools</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-py">xian-py</a></td>
-      <td>Python SDK for wallets, transactions, contracts, and asynchronous integrations</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-py">xian-py</a></td>
+      <td>Python SDK, synchronous and asynchronous: read state, send transactions, deploy contracts and follow events</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-js">xian-js</a></td>
-      <td>JavaScript / TypeScript SDK for browser apps, wallets, providers, and dapps</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-js">xian-js</a></td>
+      <td>JavaScript / TypeScript SDK: node client, wallet connection, DEX swap planning and helpers for web apps</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-linter">xian-linter</a></td>
-      <td>Contract linting with PyFlakes and authoritative Rust compiler diagnostics</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-linter">xian-linter</a></td>
+      <td>Checks contracts before deployment with the network's own Rust compiler, plus PyFlakes-style warnings; command line, HTTP service and Python package</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-playground-web">xian-playground-web</a></td>
-      <td>Browser contract playground with an isolated VM sandbox for authoring, linting, deployment, and calls</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-playground-web">xian-playground-web</a></td>
+      <td>Try contracts in the browser without a node, wallet or account; the compiler and VM run as WebAssembly</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-ide-web">xian-ide-web</a></td>
-      <td>Web IDE for writing, testing, deploying, and interacting with contracts</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-ide-web">xian-ide-web</a></td>
+      <td>Browser IDE to write, check, simulate and deploy contracts on a real network with your wallet</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">Wallets</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-wallet-browser">xian-wallet-browser</a></td>
-      <td>Browser wallet built on the official JavaScript / TypeScript SDK</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-wallet-browser">xian-wallet-browser</a></td>
+      <td>Extension for Chrome and other Chromium browsers: hold accounts, send and swap tokens, approve requests from websites</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-wallet-mobile">xian-wallet-mobile</a></td>
-      <td>Mobile wallet app for the Xian ecosystem</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-wallet-mobile">xian-wallet-mobile</a></td>
+      <td>Phone wallet, built for Android first with iOS supported; connects to websites through WalletConnect</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-wallet-cli">xian-wallet-cli</a></td>
-      <td>Terminal wallet with encrypted accounts, transaction review, and scoped agent signing grants</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-wallet-cli">xian-wallet-cli</a></td>
+      <td>Terminal wallet for people and AI agents: an agent prepares a transaction, the owner approves it or sets limits</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">Contract Standards and Examples</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-xips">xian-xips</a></td>
-      <td>Xian standards and improvement proposals, reference implementations, and interoperability tests</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-xips">xian-xips</a></td>
+      <td>Standards for tokens, permits, streaming, wrapped tokens, NFTs and names, each with a specification, reference implementation and tests</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-contracts">xian-contracts</a></td>
-      <td>Reusable Python contracts, standards and examples</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-contracts">xian-contracts</a></td>
+      <td>Library of reusable contracts, such as a name service, staking, payment streams and lotteries, with documentation, tests and pinned hashes</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-hub-web">xian-hub-web</a></td>
-      <td>Xian Hub for discovering products and reusable contracts, inspecting source and downloading versioned packages</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-hub-web">xian-hub-web</a></td>
+      <td>Xian Hub, the contract catalog: search packages, read the source, compare versions and download verified releases</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">AI and Agents</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-mcp-server">xian-mcp-server</a></td>
-      <td>Local MCP and HTTP tools for AI assistants to work with wallets, contracts, indexed data, and DEX flows</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-mcp-server">xian-mcp-server</a></td>
+      <td>Local MCP and HTTP server that lets AI assistants read the chain, search Xian Hub, quote DEX trades and, if allowed, sign transactions</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-ai-guides">xian-ai-guides</a></td>
-      <td>LLM context guides for contracts, GraphQL queries, and tests</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-ai-guides">xian-ai-guides</a></td>
+      <td>Two files to upload to any LLM: a contract writing guide and the GraphQL schema for indexed chain data</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-ai-skills">xian-ai-skills</a></td>
-      <td>Skills that teach coding agents to work with contracts, SDKs, nodes, wallets, and the DEX</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-ai-skills">xian-ai-skills</a></td>
+      <td>Skills for coding agents such as Claude Code and Codex: contracts, SDK, nodes, wallets, DEX, NFTs and more</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-intentkit">xian-intentkit</a></td>
-      <td>IntentKit fork for building AI agents with reusable skills and blockchain actions</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/xian-technology/xian-tg-bot">xian-tg-bot</a></td>
-      <td>Plugin-first Telegram bot framework for Xian</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/xian-technology/xian-tg-sticker">xian-tg-sticker</a></td>
-      <td>Animated Telegram stickers starring Ronin, the Xian snake</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-intentkit">xian-intentkit</a></td>
+      <td>Fork of IntentKit, a self-hosted team of AI agents, extended with Xian skills</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">Applications, Protocols, and Integrations</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-dex">xian-dex</a></td>
-      <td>DEX contracts, bootstrap tooling, and the SnakX web frontend</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-dex">xian-dex</a></td>
+      <td>Decentralized exchange: the market maker contracts and the SnakX web app for traders and liquidity providers</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-dex-automation">xian-dex-automation</a></td>
-      <td>Deterministic DEX automation sidecar for event-driven trading rules</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-dex-automation">xian-dex-automation</a></td>
+      <td>Trades on the DEX by fixed rules when prices change; starts in dry-run mode and comes with an admin page</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-nft">xian-nft</a></td>
-      <td>XSC-0005 contracts, bootstrap tooling, a Python mint client, and the PixelSnek NFT marketplace</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-nft">xian-nft</a></td>
+      <td>NFT contracts, the PixelSnek marketplace to draw, mint and trade, and a client that mints image files</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-dao">xian-dao</a></td>
-      <td>Contracts for shared treasuries governed by votes, and the website for them</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-dao">xian-dao</a></td>
+      <td>Shared treasuries governed by votes: the contracts and the website to create and run a DAO</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-stable-protocol">xian-stable-protocol</a></td>
-      <td>Overcollateralized stable-vault protocol and bootstrap tooling</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-stable-protocol">xian-stable-protocol</a></td>
+      <td>Stable token backed by collateral vaults, with savings, liquidation and a reserve module; a reference implementation</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-bridge">xian-bridge</a> (private)</td>
-      <td>Solana–Xian token bridge service, user interface, and operator console; repository access required</td>
+      <td nowrap><a href="https://docs.xian.technology/products/bridge">xian-bridge</a></td>
+      <td>Moves tokens between Solana and Xian; the source is private, the link opens the user guide</td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://github.com/xian-technology/xian-tg-bot">xian-tg-bot</a></td>
+      <td>Telegram bot for balances, tips, prices, DEX trades and lotteries; every command is a plugin, so you can add your own</td>
     </tr>
   </tbody>
   <tbody>
     <tr><th colspan="2" align="left">Documentation and Organization</th></tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-docs-web">xian-docs-web</a></td>
-      <td>Source for the Xian Technology documentation site</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-docs-web">xian-docs-web</a></td>
+      <td>Source of the documentation at docs.xian.technology</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-technology-web">xian-technology-web</a></td>
-      <td>Source for the Xian Technology website</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-technology-web">xian-technology-web</a></td>
+      <td>Source of the website at xian.technology</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-map">xian-map</a></td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-map">xian-map</a></td>
       <td>Interactive map of the codebase: what each repository does and how the parts connect</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/xian-technology/xian-meta">xian-meta</a></td>
-      <td>Workspace inventory, shared conventions, cross-repository designs, and launch planning</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-meta">xian-meta</a></td>
+      <td>Repository inventory, shared conventions, cross-repository designs and launch planning</td>
+    </tr>
+    <tr>
+      <td nowrap><a href="https://github.com/xian-technology/xian-tg-sticker">xian-tg-sticker</a></td>
+      <td>30 animated Telegram stickers starring Ronin, the Xian snake</td>
     </tr>
   </tbody>
 </table>
@@ -209,4 +214,7 @@ Use the [workspace guide](https://github.com/xian-technology/xian-meta/blob/main
 to find the owning repository, then follow its README and contribution guidance.
 For vulnerabilities, follow the [security policy](https://github.com/xian-technology/.github/blob/main/SECURITY.md).
 
-[Telegram](https://t.me/xian_network) · [Discord](https://discord.gg/8W9ZMxUYuA) · [Forum](https://forum.xian.org)
+[Telegram](https://t.me/xian_technology) · [X](https://x.com/xian_technology)
+
+The `xian.org` community also meets on [Telegram](https://t.me/xian_network) and
+[Discord](https://discord.gg/8W9ZMxUYuA).
