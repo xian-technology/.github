@@ -1,18 +1,45 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xian-technology/.github/main/profile/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/xian-technology/.github/main/profile/banner-light.svg" alt="Smart contracts in plain Python. An open-source blockchain for applications you can read." width="100%">
+</picture>
+
 # Xian Technology
 
-**Python-first infrastructure for programmable networks and decentralized applications.**
+**Xian is an open-source blockchain for applications you can read.** Write
+contracts in Python, test them with pytest and run them on a deterministic Rust
+VM. Malachite consensus makes every committed block final.
 
-Write smart contracts in Python, run your own network, and connect it to your
-software through Python and JavaScript / TypeScript SDKs. Xian brings together
-Malachite consensus, a deterministic contract compiler and VM, and the tools to
-build, test and operate the full stack.
-
-The project prioritizes ease of use, flexible network composition, and
-operational clarity.
+[Website](https://xian.technology) · [Documentation](https://docs.xian.technology) · [Your first contract](https://docs.xian.technology/getting-started/first-contract.html) · [Interactive code map](https://xian-technology.github.io/xian-map/)
 
 *Xian [ shee - ahn ]: an immortal or transcendent being in Taoist tradition.*
 
-[Website](https://xian.technology) · [Documentation](https://docs.xian.technology) · [Interactive code map](https://xian-technology.github.io/xian-map/)
+## A Token, Start to Finish
+
+This is a complete contract. A failed `assert` rolls back every write of the call.
+
+```python
+balances = Hash(default_value=0)
+
+@construct
+def seed():
+    balances[ctx.caller] = 1_000_000
+
+@export
+def transfer(amount: decimal, to: str):
+    assert amount > 0, "Amount must be positive"
+    assert balances[ctx.caller] >= amount, "Not enough balance"
+    balances[ctx.caller] -= amount
+    balances[to] += amount
+```
+
+## Why Xian
+
+- **Code your whole team can review.** Contracts are ordinary-looking Python functions. Engineers, auditors and product people read the same rules the chain enforces.
+- **Developers earn from usage.** By default, 30% of the fee for every successful paid call goes to the developers of the contracts it ran. Validators can change the split by vote.
+- **Final means final.** A block commits when validators holding more than two thirds of voting power sign it. From then on it can't be reverted.
+- **Costs you can predict.** Chi meters every operation. Simulate a call to see its cost before you sign.
+- **Ready for post-quantum.** The Xian network will require ML-DSA-65 signatures for every account and every block.
+- **Upgrades decided on-chain.** Validators vote on settings and protocol upgrades. Every node applies an approved change at the same height.
 
 ## Start Here
 

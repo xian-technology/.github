@@ -1,5 +1,9 @@
 # Repository Guidelines
 
+## Banner
+- `profile/banner-light.svg` and `profile/banner-dark.svg` are generated. Change `scripts/banner.py` and run `uv run scripts/banner.py`; it reads the mark, font and colours from the sibling `xian-technology-web` checkout.
+- Test the generator with `python3 -m unittest discover -s tests`.
+
 ## Shared Agent Practices
 - Keep changes clean, modular, and professional. Prefer small, cohesive modules, clear naming, explicit boundaries, and tests over quick patches.
 - When code behavior, public APIs, user workflows, operator workflows, or configuration semantics change, check whether `../xian-docs-web` needs corresponding documentation updates. If this repo is `xian-docs-web`, update the relevant published docs in place. Write durable user/developer documentation, not a changelog entry.

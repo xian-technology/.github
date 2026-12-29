@@ -19,3 +19,6 @@ jobs:
         run: |
           test -s profile/README.md
           grep -q '^# Xian Technology$' profile/README.md
+
+      - name: Test the banner generator
+        run: python3 -m unittest discover -s tests
