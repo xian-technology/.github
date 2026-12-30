@@ -47,7 +47,7 @@ def transfer(amount: decimal, to: str):
 | --- | --- |
 | Learn and try smart contracts | The [contract docs](https://docs.xian.technology/smart-contracts/), the [playground](https://github.com/xian-technology/xian-playground-web), and [ready-made contracts](https://github.com/xian-technology/xian-contracts) |
 | Build an application | The [Python SDK](https://github.com/xian-technology/xian-py) or [JavaScript / TypeScript SDK](https://github.com/xian-technology/xian-js) |
-| Use a wallet | The wallet for [Chrome](https://github.com/xian-technology/xian-wallet-browser), [phones](https://github.com/xian-technology/xian-wallet-mobile), or the [terminal](https://github.com/xian-technology/xian-wallet-cli) |
+| Use a wallet | The wallet for [Chrome](https://github.com/xian-technology/xian-wallet-browser), [phones and desktops](https://github.com/xian-technology/xian-wallet-app), or the [terminal](https://github.com/xian-technology/xian-wallet-cli) |
 | Run a local network | [xian-cli](https://github.com/xian-technology/xian-cli#local-networks), backed by [xian-stack](https://github.com/xian-technology/xian-stack) |
 | Operate nodes on servers | The [node docs](https://docs.xian.technology/node/) and [xian-deploy](https://github.com/xian-technology/xian-deploy) |
 | Work with AI assistants | [Agent skills](https://github.com/xian-technology/xian-ai-skills), [context guides](https://github.com/xian-technology/xian-ai-guides), and the [MCP server](https://github.com/xian-technology/xian-mcp-server) |
@@ -137,8 +137,8 @@ target for these repositories.
       <td>Extension for Chrome and other Chromium browsers: hold accounts, send and swap tokens, approve requests from websites</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/xian-technology/xian-wallet-mobile">xian-wallet-mobile</a></td>
-      <td>Phone wallet, built for Android first with iOS supported; connects to websites through WalletConnect</td>
+      <td nowrap><a href="https://github.com/xian-technology/xian-wallet-app">xian-wallet-app</a></td>
+      <td>Wallet for Android, iOS, Windows, macOS and Linux. Connects to websites through WalletConnect.</td>
     </tr>
     <tr>
       <td nowrap><a href="https://github.com/xian-technology/xian-wallet-cli">xian-wallet-cli</a></td>
